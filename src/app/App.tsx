@@ -8,7 +8,6 @@ import { NotFoundPage } from "../features/not-found/NotFoundPage";
 import { ResultsPage } from "../features/results/ResultsPage";
 import { RosterPage } from "../features/roster/RosterPage";
 import { SquadPage } from "../features/squad/SquadPage";
-import { SummonPage } from "../features/summon/SummonPage";
 import { UpgradesPage } from "../features/upgrades/UpgradesPage";
 
 export function App() {
@@ -24,7 +23,7 @@ export function App() {
         <Route path="battle" element={<BattlePage />} />
         <Route path="results" element={<ResultsPage />} />
         <Route path="upgrades" element={<UpgradesPage />} />
-        <Route path="summon" element={<SummonPage />} />
+        <Route path="summon" element={<Navigate replace to="/roster" />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
